@@ -182,6 +182,8 @@ h3:first-of-type {
     max-width: 640px;
     margin-bottom: 24px;
     color: var(--text);
+    text-align: justify;
+    hyphens: auto;
 }
 
 /* Call-to-action card */
@@ -224,6 +226,10 @@ h3:first-of-type {
 
 .contact-row a:hover {
     text-decoration: underline;
+}
+
+.contact-row .document-links {
+    color: var(--text-muted);
 }
 
 .contact-row span[aria-hidden] {
