@@ -28,7 +28,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led global technical programs and strategic initiatives (generative AI, machine learning, advanced computing, federated research), accelerating cloud adoption across K–12, higher education, edtech, and academic research worldwide.
 - Co-authored multiple, high-impact guides with strategic AWS partners on ML and generative AI for higher education, including case studies with Harvard Medical School, Stanford, and IU (a top 100 university by enrollment).
-- Led academic launch partnerships for [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023), Service Workbench's successor, leading the teams delivering the solution to partners and feeding partner requirements into the product roadmap.
+- Led academic launch partnerships for [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023), Service Workbench's successor, leading the teams delivering the solution to partners and building the pipeline of partner requirements that drove the product roadmap.
 
 ### Amazon Web Services (AWS)
 
