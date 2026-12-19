@@ -28,7 +28,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led global technical programs and strategic initiatives (generative AI, machine learning, advanced computing, federated research), accelerating cloud adoption across K–12, higher education, edtech, and academic research worldwide.
 - Co-authored multiple, high-impact guides with strategic AWS partners on ML and generative AI for higher education, including case studies with Harvard Medical School, Stanford, and IU (a top 100 university by enrollment).
-- Led academic launch partnerships for [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023), Service Workbench's successor, leading the teams delivering the solution to partners and building the pipeline of partner requirements that drove the product roadmap.
+- Continued driving AWS research product development through Service Workbench's successor, [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023), leading academic launch partnerships and the teams delivering the solution to partners, and carrying the partner requirements pipeline into the new product's roadmap.
 
 ### Amazon Web Services (AWS)
 
@@ -36,7 +36,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led the US Academic Medicine Solutions Architecture team (subject matter experts in EHRs, medical imaging, HL7/FHIR/OMOP, bioinformatics, HPC, genomics, and AI/ML), guiding customers on cloud architectures for AI/ML-based clinical decision support, high-throughput genomics, and precision medicine.
 - Authored strategic AWS prescriptive guidance whitepaper on modernizing healthcare-data strategy, covering interoperability, security and compliance, research enablement, AI/ML, and cost sustainability.
-- Led launch partnerships for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020, open-source secure research environments) with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other top US R1 universities, shaping the product roadmap.
+- Drove research-oriented product development for AWS as launch partnership lead for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020, open-source secure research environments), with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other top US R1 universities, building the pipeline of partner requirements that shaped the product roadmap.
 
 ### Amazon (Emerging Devices)
 
