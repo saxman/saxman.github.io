@@ -69,7 +69,7 @@ Helping enterprise customers and external developers build successful products o
 
 - *(present)* Pioneering modeling and AI techniques at the Gates Foundation to enhance access and usability of infectious disease models for researchers and global health partners.
 - Researched and developed data mining tools, visualizations, and ontology-based systems for clinical informatics and inter-institutional biomedical collaboration.
-- Co-author of 15 peer-reviewed publications across biomedical informatics, microbiology, and clinical research, with 4,600+ citations.
+- Co-author of 15 peer-reviewed publications across biomedical informatics, microbiology, and clinical research, with 5,500+ citations.
 - Designed and maintained widely used bioinformatics platforms during and after graduate study, including the Ribosomal Database Project, BSD, rrnDB, and T-RFLP analysis tools.
 - Contributed to network analyses of cancer symptoms and renal disease genes, advancing molecular-based disease classification.
 
@@ -168,8 +168,8 @@ Helping enterprise customers and external developers build successful products o
 11. Urbance JW, Cole J, Saxman P, Tiedje JM. ["BSD: the biodegradative strain database"](https://doi.org/10.1093/nar/gkg032) — *Nucleic Acids Research*, 2003
 12. Klappenbach JA, Saxman PR, Cole JR, Schmidt TM. ["rrndb: the ribosomal RNA operon copy number database"](https://academic.oup.com/nar/article/29/1/181/1116185) — *Nucleic Acids Research*, 2001 · ~1,300 citations
 13. Maidak BL, Cole JR, Lilburn TG, et al. ["The RDP-II (ribosomal database project)"](https://academic.oup.com/nar/article/29/1/173/1116006) — *Nucleic Acids Research*, 2001
-14. Maidak BL, Cole JR, Lilburn TG, Parker CT, Saxman PR, et al. ["The RDP (ribosomal database project) continues"](https://academic.oup.com/nar/article/28/1/173/2384352) — *Nucleic Acids Research*, 2000 · ~3,250 citations
-15. Marsh TL, Saxman P, Cole J, Tiedje J. ["Terminal restriction fragment length polymorphism analysis program, a web-based research tool for microbial community analysis"](https://doi.org/10.1128/aem.66.8.3616-3620.2000) — *Applied and Environmental Microbiology*, 2000 · ~445 citations
+14. Maidak BL, Cole JR, Lilburn TG, Parker CT, Saxman PR, et al. ["The RDP (ribosomal database project) continues"](https://academic.oup.com/nar/article/28/1/173/2384352) — *Nucleic Acids Research*, 2000 · ~3,300 citations
+15. Marsh TL, Saxman P, Cole J, Tiedje J. ["Terminal restriction fragment length polymorphism analysis program, a web-based research tool for microbial community analysis"](https://doi.org/10.1128/aem.66.8.3616-3620.2000) — *Applied and Environmental Microbiology*, 2000 · ~450 citations
 
 [View full publication list on Google Scholar →](https://scholar.google.com/citations?user=1k_KVTUAAAAJ&hl=en)
 
@@ -180,7 +180,7 @@ Helping enterprise customers and external developers build successful products o
 ### Education
 
 - **M.Sc. Biomedical Informatics**, University of Michigan Medical School, 2006–2008 — Clinical informatics, complex systems, and network theory
-- **B.Sc. Computer Science & B.Sc. Computer Engineering**, Michigan State University, 1994–1999 — Cognate in Biomedical Engineering. Co-authored research papers with 4,600+ citations.
+- **B.Sc. Computer Science & B.Sc. Computer Engineering**, Michigan State University, 1994–1999 — Cognate in Biomedical Engineering. Co-authored research papers with 5,500+ citations.
 
 ### Certifications
 

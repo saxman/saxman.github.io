@@ -94,7 +94,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Bahmani A, Cha K, Alavi A, et al. *Achieving inclusive healthcare through integrating education and research with AI and personalized curricula.* Nature Communications Medicine, 2025.
 - Klappenbach JA, **Saxman PR**, Cole JR, Schmidt TM. *rrnDB: the ribosomal RNA operon copy number database.* Nucleic Acids Research, 2001. ~1,300 citations.
-- Maidak BL, Cole JR, Lilburn TG, Parker CT, **Saxman PR**, et al. *The RDP (ribosomal database project) continues.* Nucleic Acids Research, 2000. ~3,250 citations.
+- Maidak BL, Cole JR, Lilburn TG, Parker CT, **Saxman PR**, et al. *The RDP (ribosomal database project) continues.* Nucleic Acids Research, 2000. ~3,300 citations.
 
 ## Skills & Credentials
 
