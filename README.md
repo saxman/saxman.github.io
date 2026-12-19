@@ -179,8 +179,8 @@ Helping enterprise customers and external developers build successful products o
 
 ### Education
 
-- **M.Sc. Biomedical Informatics**, University of Michigan Medical School, 2006–2008 — Clinical informatics, complex systems, and network theory. Co-authored research papers with 300+ citations.
-- **B.Sc. Computer Science & B.Sc. Computer Engineering**, Michigan State University, 1994–1999 — Cognate in Biomedical Engineering. Co-authored research papers with 5,100+ citations.
+- **M.Sc. Biomedical Informatics**, University of Michigan Medical School, 2006–2008 — Clinical informatics, complex systems, and network theory. Co-authored research on clinical and translational research informatics, including privacy-preserving data sharing, research resource discovery, and network analysis of disease genes and symptoms, with 300+ citations.
+- **B.Sc. Computer Science & B.Sc. Computer Engineering**, Michigan State University, 1994–1999 — Cognate in Biomedical Engineering. Co-authored research on microbial bioinformatics, including ribosomal RNA databases and web-based tools for microbial community analysis, with 5,100+ citations.
 
 ### Certifications
 
