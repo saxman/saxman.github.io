@@ -250,6 +250,10 @@ section ul li, section ol li {
     gap: 2px;
 }
 
+section ul li:last-child, section ol li:last-child {
+    border-bottom: none;
+}
+
 section ol {
     counter-reset: pub;
 }
