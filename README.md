@@ -47,7 +47,7 @@ Leading AI and research engineering at the Gates Foundation's Institute for Dise
 Designing and delivering data-intensive, scientific, and clinical software systems with an emphasis on clean architecture, usable APIs, and user-centered design.
 
 - *(present)* Guiding architectural decisions for modeling and AI frameworks at the Gates Foundation, and leading broader architecture decisions for end-to-end scientific workflows across the Institute, from model development and calibration through analysis.
-- Led design and development of novel third-party data, AI, and ML services for Amazon Halo, Echo Buds, and Echo Loop (Amazon's first health and wellness consumer devices).
+- Led design and development of third-party data, AI, and ML services for Amazon Halo, Echo Buds, and Echo Loop (Amazon's first health and wellness consumer devices).
 - Architected interoperable, HIPAA-compliant clinical research platforms and cross-institute federated research systems at the University of Michigan.
 - Led architecture of Google's medical record interoperability services/APIs for Google Health, and developed full-stack, large-scale web applications, including Google's Flu Vaccine Finder.
 - Designed repeatable, complex technical solutions drawing on microservices, serverless, event-driven systems, full-stack web and mobile application architectures.
@@ -57,11 +57,11 @@ Designing and delivering data-intensive, scientific, and clinical software syste
 Helping enterprise customers and external developers build successful products on cloud and platform technologies, with a focus on health, science, and geospatial.
 
 - Principal Solutions Architect at AWS guiding academic medicine customers on cloud architectures for clinical decision support, high-throughput genomics, and precision medicine.
-- Managed strategic AWS initiatives around generative AI, machine learning, advanced computing, and federated research for academic institutions worldwide.
+- Managed AWS initiatives in generative AI, machine learning, advanced computing, and federated research for academic institutions worldwide.
 - Led academic research launch partnerships for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020), with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other top US R1 universities, and for its successor, [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023). Led the teams delivering these solutions to partners, and built the pipeline of partner requirements that drove both products' roadmaps.
 - Staff Developer Advocate for Google Maps, scaling developer messaging and supporting geospatial data visualizations and mobile mapping applications.
 - Lead Developer Advocate for Google Health, supporting the platform's pivot to integrated clinical and device/wearable data, and represented Google at HHS ONC on PHRs in meaningful use.
-- Managed launch-critical health & wellness developer partnerships for Google Wear, Glass, Maps, and Fit, and key Amazon Halo partners (Cerner, John Hancock, Weight Watchers).
+- Managed launch-critical health & wellness developer partnerships for Google Wear, Glass, Maps, and Fit, and Amazon Halo launch partners (Cerner, John Hancock, Weight Watchers).
 
 #### Biomedical Research & Science
 
@@ -89,11 +89,11 @@ Helping enterprise customers and external developers build successful products o
 
 **Gates Foundation, Institute for Disease Modeling** — Leading AI and research engineering to advance global health, directing the delivery of infectious disease and health models, modeling frameworks, and AI systems that help researchers build the evidence behind the Gates Foundation's strategy and investment decisions for malaria, HIV, polio, maternal/infant health, and other priority programs. Guiding the team's development of modeling and AI techniques that make models easier for researchers and global health partners to access and use.
 
-**Amazon Web Services (AWS)** — Led global technical programs to accelerate adoption of cloud services by education and academic research institutions worldwide. Developed strategic initiatives around generative AI, machine learning, advanced computing, and federated research for K–12, higher education, and academic research customers.
+**Amazon Web Services (AWS)** — Led global technical programs to accelerate adoption of cloud services by education and academic research institutions worldwide. Developed programs in generative AI, machine learning, advanced computing, and federated research for K–12, higher education, and academic research customers.
 
 **Amazon Web Services (AWS), Head of US Academic Medicine** — Led Academic Medicine Solutions Architecture for the US market. Team of subject matter experts in EHRs, medical imaging, healthcare data standards (HL7, FHIR, OMOP), bioinformatics, HPC, genomics, and AI/ML. Guided customers on optimal cloud architectures and complex healthcare and biomedical research problems including clinical decision support and precision medicine.
 
-**Amazon (Emerging Devices)** — Led design and development of novel third-party data, AI, and ML services for Amazon Halo, Echo Buds, and Echo Loop (Amazon's first health and wellness consumer devices). Managed technical partnerships with Cerner, John Hancock, and Weight Watchers.
+**Amazon (Emerging Devices)** — Led design and development of third-party data, AI, and ML services for Amazon Halo, Echo Buds, and Echo Loop (Amazon's first health and wellness consumer devices). Managed technical partnerships with Cerner, John Hancock, and Weight Watchers.
 
 **Google (Android)** — Led global, cross-functional Android Devices, Media & Fitness Developer Relations team responsible for Android device launches and support, including Google Wear, Google Fit, and Google TV.
 
@@ -109,7 +109,7 @@ Helping enterprise customers and external developers build successful products o
 
 ## Featured Work
 
-- **Whitepaper** — [Modernizing your healthcare-data strategy](https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-modern-healthcare-data/introduction.html). AWS Prescriptive Guidance, November 2023. Procedural, organizational, and technical guidance for healthcare executives advancing a data-driven mission, covering interoperability, security and compliance, research enablement, and cost sustainability, framed around the Quadruple Aim.
+- **Whitepaper** — Modernizing your healthcare-data strategy. AWS Prescriptive Guidance, November 2023. Procedural, organizational, and technical guidance for healthcare executives advancing a data-driven mission, covering interoperability, security and compliance, research enablement, and cost sustainability, framed around the Quadruple Aim.
 
 - **Blog Post** — [HMS People Heart Study streamlines digital research with AWS](https://aws.amazon.com/blogs/industries/hms-people-heart-study-streamlines-digital-research-with-aws/). AWS Industries Blog, June 2025. How Harvard Medical School's People Heart Study uses AWS HealthLake and connected services to ingest patients' provider records and deliver personalized cardiovascular-risk insights through an iPhone app.
 

@@ -26,8 +26,8 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 *Global Technical Lead, Education and Academic Research* · Oct 2022 – Oct 2024
 
-- Led global technical programs and strategic initiatives (generative AI, machine learning, advanced computing, federated research), accelerating cloud adoption across K–12, higher education, edtech, and academic research worldwide.
-- Co-authored multiple, high-impact guides with strategic AWS partners on ML and generative AI for higher education, including case studies with Harvard Medical School, Stanford, and IU International University.
+- Led AWS's global technical programs in generative AI, machine learning, advanced computing, and federated research for K–12, higher education, edtech, and academic research customers.
+- Co-authored ML and generative AI guides for higher education with AWS Strategic Partners, including case studies with Harvard Medical School, Stanford, and IU International University.
 - Continued driving AWS research product development through Service Workbench's successor, [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023), leading academic launch partnerships and the teams delivering the solution to partners, and carrying the partner requirements pipeline into the new product's roadmap.
 
 ### Amazon Web Services (AWS)
@@ -35,15 +35,15 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 *Head of US Academic Medicine Solutions Architecture, Pr. Solutions Architect, Senior Manager* · Apr 2020 – Oct 2022
 
 - Led the US Academic Medicine Solutions Architecture team (subject matter experts in EHRs, medical imaging, HL7/FHIR/OMOP, bioinformatics, HPC, genomics, and AI/ML), guiding customers on cloud architectures for AI/ML-based clinical decision support, high-throughput genomics, and precision medicine.
-- Authored strategic AWS prescriptive guidance whitepaper on modernizing healthcare-data strategy, covering interoperability, security and compliance, research enablement, AI/ML, and cost sustainability.
+- Authored AWS Prescriptive Guidance for healthcare executives on modernizing healthcare-data strategy, covering interoperability, security and compliance, research enablement, AI/ML, and cost sustainability.
 - Drove research-oriented product development for AWS as launch partnership lead for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020, open-source secure research environments), with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other top US R1 universities, building the pipeline of partner requirements that shaped the product roadmap.
 
 ### Amazon (Emerging Devices)
 
 *Principal Solutions Architect, Senior Engineering Manager* · Feb 2018 – Apr 2020
 
-- Led design and development of novel third-party data, AI (Alexa), and ML (health inferencing) services for Amazon Halo, Echo Buds, and Echo Loop: Amazon's first health and wellness consumer devices.
-- Launched critical technical integrations with key partners: Cerner, John Hancock, and Weight Watchers.
+- Led design and development of third-party data, AI (Alexa), and ML (health inferencing) services for Amazon Halo, Echo Buds, and Echo Loop: Amazon's first health and wellness consumer devices.
+- Delivered technical integrations with Cerner, John Hancock, and Weight Watchers for the Amazon Halo launch.
 
 ### Google (Android)
 
@@ -65,13 +65,13 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Scaled developer outreach for the Google Maps APIs to tens of thousands of developers through YouTube content.
 - Focused on mobile app development, geospatial data visualizations, and helping developers create compelling map applications at scale.
-- Presented strategic content at Google I/O on geospatial visualizations, mobile mapping, and location-aware experiences.
+- Presented at Google I/O on geospatial visualizations, mobile mapping, and location-aware experiences.
 
 ### Google (Health)
 
 *Lead Developer Advocate* · Mar 2010 – Jan 2012
 
-- Led key partner technical integrations (e.g. Fitbit) as Google Health pivoted from a personal health record to a health & wellness platform supporting clinical data, smart scales, wearables, and sleep trackers ([ref](https://techcrunch.com/2010/09/15/google-health-gets-a-wellness-makeover-now-integrated-with-fitbit-and-cardiotrainer/)).
+- Led partner technical integrations, including Fitbit, as Google Health pivoted from a personal health record to a health & wellness platform supporting clinical data, smart scales, wearables, and sleep trackers ([ref](https://techcrunch.com/2010/09/15/google-health-gets-a-wellness-makeover-now-integrated-with-fitbit-and-cardiotrainer/)).
 - Represented Google at HHS ONC on PHRs in meaningful use and architected interoperability APIs that enabled tens of thousands of users to transition their Google Health records to other systems as the platform was sunset ([ref](https://googleblog.blogspot.com/2011/06/update-on-google-health-and-google.html)).
 - Created Google Flu Vaccine Finder, which ensured that millions could find influenza/H1N1 vaccines through Flu.gov ([ref](https://stacks.cdc.gov/view/cdc/27360/cdc_27360_DS1.pdf)).
 
@@ -122,7 +122,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - *Blog Post:* **[HMS People Heart Study streamlines digital research with AWS](https://aws.amazon.com/blogs/industries/hms-people-heart-study-streamlines-digital-research-with-aws/).** AWS Industries Blog, June 2025. How Harvard Medical School's People Heart Study uses AWS HealthLake and connected services to ingest patients' provider records and deliver personalized cardiovascular-risk insights through an iPhone app.
 - *Blog Post:* **[Germany's International University of Applied Sciences automates creation of educational videos using generative AI, serverless on AWS](https://aws.amazon.com/blogs/publicsector/germanys-international-university-of-applied-sciences-automates-creation-of-educational-videos-using-generative-ai-serverless-on-aws/).** AWS Public Sector Blog, May 2024. How IU, Germany's largest university with 130,000+ students, replaced a manual video production workflow with a serverless, generative-AI pipeline capable of producing the 24,000 educational videos needed for 2024.
-- *Whitepaper:* **[Modernizing your healthcare-data strategy](https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-modern-healthcare-data/introduction.html).** AWS Prescriptive Guidance, November 2023. Procedural, organizational, and technical guidance for healthcare executives advancing a data-driven mission, covering interoperability, security and compliance, research enablement, and cost sustainability, framed around the Quadruple Aim.
+- *Whitepaper:* **Modernizing your healthcare-data strategy.** AWS Prescriptive Guidance, November 2023. Procedural, organizational, and technical guidance for healthcare executives advancing a data-driven mission, covering interoperability, security and compliance, research enablement, and cost sustainability, framed around the Quadruple Aim.
 - *Blog Post:* **[Generative AI in education: Building AI solutions using course lecture content](https://aws.amazon.com/blogs/publicsector/generative-ai-education-building-ai-solutions-using-course-lecture-content/).** AWS Public Sector Blog, October 2023. Reference patterns and architecture for turning recorded course lectures into generative AI-powered learning experiences, including summarization, homework generation, chatbots, and personalized learning features for higher education.
 - *Lecture:* **[Research Foundations on Amazon Web Services](https://www.youtube.com/watch?v=fifoPAgDOYU).** Stanford Deep Data Research Center, July 2022. Academic lecture introducing the foundations of running research workloads on AWS, oriented toward academic research teams and PIs new to cloud-based scientific computing.
 - *Blog Post:* **[Hummingbird: a tool for effective prediction of performance and costs of genomics workloads on AWS](https://aws.amazon.com/blogs/industries/hummingbird-a-tool-for-effective-prediction-of-performance-and-costs-of-genomics-workloads-on-aws/).** AWS Industries Blog, March 2022. Introduces Hummingbird, an open-source Stanford tool that profiles genomics workloads and recommends the fastest and most cost-effective EC2 instance types, illustrated with BWA-MEM and GATK HaplotypeCaller workflows.

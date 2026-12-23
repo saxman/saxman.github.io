@@ -24,8 +24,8 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 *Global Technical Lead, Education and Academic Research* · Oct 2022 – Oct 2024
 
-- Led global technical programs and strategic initiatives (generative AI, machine learning, advanced computing, federated research), accelerating cloud adoption across K–12, higher education, edtech, and academic research.
-- Co-authored multiple, high-impact guides with strategic AWS partners on ML and generative AI for higher education, including case studies with Harvard Medical School, Stanford, and IU International University.
+- Led AWS's global technical programs in generative AI, machine learning, advanced computing, and federated research for K–12, higher education, edtech, and academic research customers.
+- Co-authored ML and generative AI guides for higher education with AWS Strategic Partners, including case studies with Harvard Medical School, Stanford, and IU International University.
 - Continued driving AWS research product development through Service Workbench's successor, Research and Engineering Studio on AWS, leading academic launch partnerships and carrying the partner requirements pipeline into its roadmap.
 
 ### Amazon Web Services (AWS)
@@ -33,15 +33,15 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 *Head of US Academic Medicine Solutions Architecture, Pr. Solutions Architect, Senior Manager* · Apr 2020 – Oct 2022
 
 - Led the US Academic Medicine Solutions Architecture team (subject matter experts in EHRs, medical imaging, HL7/FHIR/OMOP, bioinformatics, HPC, genomics, and AI/ML), guiding customers on cloud architectures for AI/ML-based clinical decision support, high-throughput genomics, and precision medicine.
-- Authored strategic AWS prescriptive guidance whitepaper on modernizing healthcare-data strategy, covering interoperability, security and compliance, research enablement, AI/ML, and cost sustainability.
+- Authored AWS Prescriptive Guidance for healthcare executives on modernizing healthcare-data strategy, covering interoperability, security and compliance, research enablement, AI/ML, and cost sustainability.
 - Drove research-oriented product development for AWS as launch partnership lead for Service Workbench on AWS (open-source secure research environments), with Harvard DBMI, Stanford's Deep Data Research Center, and other top R1 universities, building the partner requirements pipeline that shaped the product roadmap.
 
 ### Amazon (Emerging Devices)
 
 *Principal Solutions Architect, Senior Engineering Manager* · Feb 2018 – Apr 2020
 
-- Led design and development of novel third-party data, AI (Alexa), and ML (health inferencing) services for Amazon Halo, Echo Buds, and Echo Loop: Amazon's first health and wellness consumer devices.
-- Launched critical technical integrations with key partners: Cerner, John Hancock, and Weight Watchers.
+- Led design and development of third-party data, AI (Alexa), and ML (health inferencing) services for Amazon Halo, Echo Buds, and Echo Loop: Amazon's first health and wellness consumer devices.
+- Delivered technical integrations with Cerner, John Hancock, and Weight Watchers for the Amazon Halo launch.
 
 ### Google (Android)
 
@@ -62,13 +62,13 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 *Staff Developer Advocate* · Jan 2012 – Jan 2014
 
 - Scaled developer outreach for the Google Maps APIs to tens of thousands of developers through YouTube content.
-- Presented strategic content at Google I/O on geospatial visualizations, mobile mapping, and location-aware experiences.
+- Presented at Google I/O on geospatial visualizations, mobile mapping, and location-aware experiences.
 
 ### Google (Health)
 
 *Lead Developer Advocate* · Mar 2010 – Jan 2012
 
-- Led key partner technical integrations (e.g. Fitbit) as Google Health pivoted from a personal health record to a health & wellness platform supporting clinical data, smart scales, wearables, and sleep trackers ([ref](https://techcrunch.com/2010/09/15/google-health-gets-a-wellness-makeover-now-integrated-with-fitbit-and-cardiotrainer/)).
+- Led partner technical integrations, including Fitbit, as Google Health pivoted from a personal health record to a health & wellness platform supporting clinical data, smart scales, wearables, and sleep trackers ([ref](https://techcrunch.com/2010/09/15/google-health-gets-a-wellness-makeover-now-integrated-with-fitbit-and-cardiotrainer/)).
 - Represented Google at HHS ONC on PHRs in meaningful use and architected interoperability APIs that enabled tens of thousands of users to transition their Google Health records to other systems as the platform was sunset ([ref](https://googleblog.blogspot.com/2011/06/update-on-google-health-and-google.html)).
 - Created Google Flu Vaccine Finder, which ensured that millions could find influenza/H1N1 vaccines through Flu.gov ([ref](https://stacks.cdc.gov/view/cdc/27360/cdc_27360_DS1.pdf)).
 
