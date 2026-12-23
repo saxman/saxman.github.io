@@ -26,7 +26,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led AWS's global technical programs in generative AI, machine learning, advanced computing, and federated research for K–12, higher education, edtech, and academic research customers.
 - Co-authored ML and generative AI guides for higher education with AWS Strategic Partners, including case studies with Harvard Medical School, Stanford, and IU International University.
-- Continued driving AWS research product development through Service Workbench's successor, Research and Engineering Studio on AWS, leading academic launch partnerships and carrying the partner requirements pipeline into its roadmap.
+- Led academic launch partnerships for Research and Engineering Studio on AWS, Service Workbench's successor, and carried the partner requirements pipeline into its roadmap.
 
 ### Amazon Web Services (AWS)
 
@@ -34,7 +34,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led the US Academic Medicine Solutions Architecture team (subject matter experts in EHRs, medical imaging, HL7/FHIR/OMOP, bioinformatics, HPC, genomics, and AI/ML), guiding customers on cloud architectures for AI/ML-based clinical decision support, high-throughput genomics, and precision medicine.
 - Authored AWS Prescriptive Guidance for healthcare executives on modernizing healthcare-data strategy, covering interoperability, security and compliance, research enablement, AI/ML, and cost sustainability.
-- Drove research-oriented product development for AWS as launch partnership lead for Service Workbench on AWS (open-source secure research environments), with Harvard DBMI, Stanford's Deep Data Research Center, and other top R1 universities, building the partner requirements pipeline that shaped the product roadmap.
+- Led launch partnerships for Service Workbench on AWS (open-source secure research environments) with Harvard DBMI, Stanford's Deep Data Research Center, and other R1 universities, and built the partner requirements pipeline that shaped its roadmap.
 
 ### Amazon (Emerging Devices)
 
@@ -47,14 +47,14 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 *Global Developer Relations Lead, Senior Manager* · Feb 2016 – Feb 2018
 
-- Led the global, cross-functional Android Devices, Media & Fitness Developer Relations team responsible for Android device launches and support across wearables, TVs, and tablets (Google Wear, Fit, and TV).
+- Led the global, cross-functional Android Devices, Media & Fitness Developer Relations team responsible for Android device launches and support across wearables, TVs, and tablets (Android Wear, Google Fit, Google TV).
 - Set strategy and produced launch-critical developer content (talks, tutorials, code samples) for major Android platform releases and developer events including Google I/O and Google Developer Days.
 
 ### Google
 
 *Global Developer Partnerships Lead, Senior Manager* · Jan 2014 – Feb 2016
 
-- Managed the global Health & Wellness Developer Partnerships team for launch-critical partnerships across Google Wear, Glass, Maps, and Fit ([ref](https://android.googleblog.com/2014/10/google-fit.html)).
+- Managed the global Health & Wellness Developer Partnerships team for launch-critical partnerships across Android Wear, Google Glass, Maps, and Fit ([ref](https://android.googleblog.com/2014/10/google-fit.html)).
 - Led third-party go-to-market strategy for Google product launches with health and wellness use cases.
 
 ### Google (Maps)
@@ -70,7 +70,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led partner technical integrations, including Fitbit, as Google Health pivoted from a personal health record to a health & wellness platform supporting clinical data, smart scales, wearables, and sleep trackers ([ref](https://techcrunch.com/2010/09/15/google-health-gets-a-wellness-makeover-now-integrated-with-fitbit-and-cardiotrainer/)).
 - Represented Google at HHS ONC on PHRs in meaningful use and architected interoperability APIs that enabled tens of thousands of users to transition their Google Health records to other systems as the platform was sunset ([ref](https://googleblog.blogspot.com/2011/06/update-on-google-health-and-google.html)).
-- Created Google Flu Vaccine Finder, which ensured that millions could find influenza/H1N1 vaccines through Flu.gov ([ref](https://stacks.cdc.gov/view/cdc/27360/cdc_27360_DS1.pdf)).
+- Created Google Flu Vaccine Finder, which helped millions find influenza/H1N1 vaccines through Flu.gov ([ref](https://stacks.cdc.gov/view/cdc/27360/cdc_27360_DS1.pdf)).
 
 ### University of Michigan Health System
 

@@ -28,7 +28,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led AWS's global technical programs in generative AI, machine learning, advanced computing, and federated research for K–12, higher education, edtech, and academic research customers.
 - Co-authored ML and generative AI guides for higher education with AWS Strategic Partners, including case studies with Harvard Medical School, Stanford, and IU International University.
-- Continued driving AWS research product development through Service Workbench's successor, [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023), leading academic launch partnerships and the teams delivering the solution to partners, and carrying the partner requirements pipeline into the new product's roadmap.
+- Led academic launch partnerships for [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023), Service Workbench's successor, and the teams delivering it to partners; carried the partner requirements pipeline into its roadmap.
 
 ### Amazon Web Services (AWS)
 
@@ -36,7 +36,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led the US Academic Medicine Solutions Architecture team (subject matter experts in EHRs, medical imaging, HL7/FHIR/OMOP, bioinformatics, HPC, genomics, and AI/ML), guiding customers on cloud architectures for AI/ML-based clinical decision support, high-throughput genomics, and precision medicine.
 - Authored AWS Prescriptive Guidance for healthcare executives on modernizing healthcare-data strategy, covering interoperability, security and compliance, research enablement, AI/ML, and cost sustainability.
-- Drove research-oriented product development for AWS as launch partnership lead for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020, open-source secure research environments), with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other top US R1 universities, building the pipeline of partner requirements that shaped the product roadmap.
+- Led launch partnerships for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020, open-source secure research environments) with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other US R1 universities, and built the partner requirements pipeline that shaped its roadmap.
 
 ### Amazon (Emerging Devices)
 
@@ -49,14 +49,14 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 *Global Developer Relations Lead, Senior Manager* · Feb 2016 – Feb 2018
 
-- Led the global, cross-functional Android Devices, Media & Fitness Developer Relations team responsible for Android device launches and support across wearables, TVs, and tablets (e.g. Google Wear, Google Fit, Google TV).
+- Led the global, cross-functional Android Devices, Media & Fitness Developer Relations team responsible for Android device launches and support across wearables, TVs, and tablets (e.g. Android Wear, Google Fit, Google TV).
 - Set strategy and produced launch-critical developer content (talks, tutorials, code samples) for major Android platform releases and developer events including Google I/O and Google Developer Days.
 
 ### Google
 
 *Global Developer Partnerships Lead, Senior Manager* · Jan 2014 – Feb 2016
 
-- Managed the global Health & Wellness Developer Partnerships team for launch-critical partnerships across Google Wear, Glass, Maps, and Fit ([ref](https://android.googleblog.com/2014/10/google-fit.html)).
+- Managed the global Health & Wellness Developer Partnerships team for launch-critical partnerships across Android Wear, Google Glass, Maps, and Fit ([ref](https://android.googleblog.com/2014/10/google-fit.html)).
 - Led third-party go-to-market strategy for all Google product launches with health and wellness use cases.
 
 ### Google (Maps)
@@ -64,7 +64,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 *Staff Developer Advocate* · Jan 2012 – Jan 2014
 
 - Scaled developer outreach for the Google Maps APIs to tens of thousands of developers through YouTube content.
-- Focused on mobile app development, geospatial data visualizations, and helping developers create compelling map applications at scale.
+- Focused on mobile app development, geospatial data visualizations, and helping developers build map applications.
 - Presented at Google I/O on geospatial visualizations, mobile mapping, and location-aware experiences.
 
 ### Google (Health)
@@ -73,7 +73,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Led partner technical integrations, including Fitbit, as Google Health pivoted from a personal health record to a health & wellness platform supporting clinical data, smart scales, wearables, and sleep trackers ([ref](https://techcrunch.com/2010/09/15/google-health-gets-a-wellness-makeover-now-integrated-with-fitbit-and-cardiotrainer/)).
 - Represented Google at HHS ONC on PHRs in meaningful use and architected interoperability APIs that enabled tens of thousands of users to transition their Google Health records to other systems as the platform was sunset ([ref](https://googleblog.blogspot.com/2011/06/update-on-google-health-and-google.html)).
-- Created Google Flu Vaccine Finder, which ensured that millions could find influenza/H1N1 vaccines through Flu.gov ([ref](https://stacks.cdc.gov/view/cdc/27360/cdc_27360_DS1.pdf)).
+- Created Google Flu Vaccine Finder, which helped millions find influenza/H1N1 vaccines through Flu.gov ([ref](https://stacks.cdc.gov/view/cdc/27360/cdc_27360_DS1.pdf)).
 
 ### University of Michigan Health System
 
@@ -81,7 +81,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - Architected interoperable, HIPAA-compliant clinical research platforms and cross-institute federated research systems at the Michigan Institute for Clinical & Health Research (MICHR), and managed the engineering team delivering software systems for clinical and translational research.
 - Researched and developed data mining tools, visualizations, and ontology-based systems for clinical informatics and inter-institutional biomedical collaboration.
-- Contributed to network analyses of cancer symptoms and renal disease genes, advancing molecular-based disease classification.
+- Contributed to network analyses of cancer symptoms and renal disease genes toward a molecular-based classification of renal disease.
 
 ## Education
 
@@ -122,13 +122,13 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 
 - *Blog Post:* **[HMS People Heart Study streamlines digital research with AWS](https://aws.amazon.com/blogs/industries/hms-people-heart-study-streamlines-digital-research-with-aws/).** AWS Industries Blog, June 2025. How Harvard Medical School's People Heart Study uses AWS HealthLake and connected services to ingest patients' provider records and deliver personalized cardiovascular-risk insights through an iPhone app.
 - *Blog Post:* **[Germany's International University of Applied Sciences automates creation of educational videos using generative AI, serverless on AWS](https://aws.amazon.com/blogs/publicsector/germanys-international-university-of-applied-sciences-automates-creation-of-educational-videos-using-generative-ai-serverless-on-aws/).** AWS Public Sector Blog, May 2024. How IU, Germany's largest university with 130,000+ students, replaced a manual video production workflow with a serverless, generative-AI pipeline capable of producing the 24,000 educational videos needed for 2024.
-- *Whitepaper:* **Modernizing your healthcare-data strategy.** AWS Prescriptive Guidance, November 2023. Procedural, organizational, and technical guidance for healthcare executives advancing a data-driven mission, covering interoperability, security and compliance, research enablement, and cost sustainability, framed around the Quadruple Aim.
+- *Whitepaper:* **Modernizing your healthcare-data strategy.** AWS Prescriptive Guidance, November 2023. Procedural, organizational, and technical guidance for healthcare executives, covering interoperability, security and compliance, research enablement, and cost sustainability, framed around the Quadruple Aim.
 - *Blog Post:* **[Generative AI in education: Building AI solutions using course lecture content](https://aws.amazon.com/blogs/publicsector/generative-ai-education-building-ai-solutions-using-course-lecture-content/).** AWS Public Sector Blog, October 2023. Reference patterns and architecture for turning recorded course lectures into generative AI-powered learning experiences, including summarization, homework generation, chatbots, and personalized learning features for higher education.
 - *Lecture:* **[Research Foundations on Amazon Web Services](https://www.youtube.com/watch?v=fifoPAgDOYU).** Stanford Deep Data Research Center, July 2022. Academic lecture introducing the foundations of running research workloads on AWS, oriented toward academic research teams and PIs new to cloud-based scientific computing.
 - *Blog Post:* **[Hummingbird: a tool for effective prediction of performance and costs of genomics workloads on AWS](https://aws.amazon.com/blogs/industries/hummingbird-a-tool-for-effective-prediction-of-performance-and-costs-of-genomics-workloads-on-aws/).** AWS Industries Blog, March 2022. Introduces Hummingbird, an open-source Stanford tool that profiles genomics workloads and recommends the fastest and most cost-effective EC2 instance types, illustrated with BWA-MEM and GATK HaplotypeCaller workflows.
 - *Blog Post:* **[Improving the utilization of wearable device data using an AWS data lake](https://aws.amazon.com/blogs/industries/improving-the-utilization-of-wearable-device-data-using-an-aws-data-lake/).** AWS Industries Blog, February 2021. How healthcare organizations can build an AWS data lake to ingest, normalize, and analyze wearable-device data across manufacturers and sampling rates, enabling research aggregation and machine learning on patient-generated health data.
 - *Webinar:* **[Texas A&M University's approach to modernizing research through the cloud](https://pages.awscloud.com/IMAGINE-January-2021-Session1.html).** AWS IMAGINE for Education, January 2021. Fireside chat with Dr. Joshua Kissee on STAR (Secure Technologies for Aggie Researchers), Texas A&M's self-service cloud platform for research computing, secure data collaboration, and AI/ML workloads.
-- *Conference Talk:* **[Building Rich Media Experiences with Android](https://www.youtube.com/watch?v=e6GZveYJxzA).** Google Developer Days India, December 2017. Co-presented with Dan Galpin on building outstanding media apps for Android, covering the Android Media Framework, picture-in-picture, MediaStyle notifications, the Channels and Programs API for Android TV, and high-performance audio for media creation apps.
+- *Conference Talk:* **[Building Rich Media Experiences with Android](https://www.youtube.com/watch?v=e6GZveYJxzA).** Google Developer Days India, December 2017. Co-presented with Dan Galpin on building media apps for Android, covering the Android Media Framework, picture-in-picture, MediaStyle notifications, the Channels and Programs API for Android TV, and high-performance audio for media creation apps.
 - *Webinar:* **[UXD: What is User Context and Why Does it Matter?](https://www.youtube.com/watch?v=kckJl6MVot0)** Android Developers, January 2014. Episode in the User Experience Design for Developers series, distilling user-research data on how people use their devices, the expectations they bring, and how those expectations shift with context.
 - *Webinar:* **[Google Maps API: Snazzy Maps](https://www.youtube.com/watch?v=iPq69CnYxMA).** Google Developers, December 2013. Spotlight on Snazzy Maps, a community-driven gallery of styled-map presets for the Google Maps API.
 - *Conference Talk:* **[Making Location Meaningful with the Google Maps APIs](https://www.youtube.com/watch?v=ggxGc_yT80s).** Google I/O 2013. Co-presented with Kasia Derc-Fenske on going beyond raw position by using destinations, history, and behavior to deliver richer location-aware experiences with the Google Maps APIs.

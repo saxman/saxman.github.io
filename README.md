@@ -58,10 +58,10 @@ Helping enterprise customers and external developers build successful products o
 
 - Principal Solutions Architect at AWS guiding academic medicine customers on cloud architectures for clinical decision support, high-throughput genomics, and precision medicine.
 - Managed AWS initiatives in generative AI, machine learning, advanced computing, and federated research for academic institutions worldwide.
-- Led academic research launch partnerships for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020), with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other top US R1 universities, and for its successor, [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023). Led the teams delivering these solutions to partners, and built the pipeline of partner requirements that drove both products' roadmaps.
+- Led academic research launch partnerships for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020), with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other US R1 universities, and for its successor, [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023). Led the teams delivering these solutions to partners, and built the pipeline of partner requirements that drove both products' roadmaps.
 - Staff Developer Advocate for Google Maps, scaling developer messaging and supporting geospatial data visualizations and mobile mapping applications.
 - Lead Developer Advocate for Google Health, supporting the platform's pivot to integrated clinical and device/wearable data, and represented Google at HHS ONC on PHRs in meaningful use.
-- Managed launch-critical health & wellness developer partnerships for Google Wear, Glass, Maps, and Fit, and Amazon Halo launch partners (Cerner, John Hancock, Weight Watchers).
+- Managed launch-critical health & wellness developer partnerships for Android Wear, Google Glass, Maps, and Fit, and Amazon Halo launch partners (Cerner, John Hancock, Weight Watchers).
 
 #### Biomedical Research & Science
 
@@ -71,7 +71,7 @@ Helping enterprise customers and external developers build successful products o
 - Researched and developed data mining tools, visualizations, and ontology-based systems for clinical informatics and inter-institutional biomedical collaboration.
 - Co-author of 15 peer-reviewed publications across biomedical informatics, microbiology, and clinical research, with 5,500+ citations.
 - Designed and maintained widely used bioinformatics platforms during and after graduate study, including the Ribosomal Database Project, BSD, rrnDB, and T-RFLP analysis tools.
-- Contributed to network analyses of cancer symptoms and renal disease genes, advancing molecular-based disease classification.
+- Contributed to network analyses of cancer symptoms and renal disease genes toward a molecular-based classification of renal disease.
 
 ### Full Work History
 
@@ -95,11 +95,11 @@ Helping enterprise customers and external developers build successful products o
 
 **Amazon (Emerging Devices)** — Led design and development of third-party data, AI, and ML services for Amazon Halo, Echo Buds, and Echo Loop (Amazon's first health and wellness consumer devices). Managed technical partnerships with Cerner, John Hancock, and Weight Watchers.
 
-**Google (Android)** — Led global, cross-functional Android Devices, Media & Fitness Developer Relations team responsible for Android device launches and support, including Google Wear, Google Fit, and Google TV.
+**Google (Android)** — Led global, cross-functional Android Devices, Media & Fitness Developer Relations team responsible for Android device launches and support, including Android Wear, Google Fit, and Google TV.
 
-**Google** — Managed global Health & Wellness Developer Partnerships team responsible for launch-critical partnerships for Google Wear, Glass, Maps, and Fit. Led third-party go-to-market strategy for all Google product launches with health & wellness use cases.
+**Google** — Managed global Health & Wellness Developer Partnerships team responsible for launch-critical partnerships for Android Wear, Google Glass, Maps, and Fit. Led third-party go-to-market strategy for all Google product launches with health & wellness use cases.
 
-**Google (Maps)** — Focused on mobile app development, geospatial data visualizations, and helping developers create compelling map applications at scale.
+**Google (Maps)** — Focused on mobile app development, geospatial data visualizations, and helping developers build map applications.
 
 **Google (Health)** — Led technical integrations as Google Health pivoted from a personal health record to a health & wellness platform. Represented Google at HHS ONC on PHRs in meaningful use. Led architecture of medical record interoperability APIs and developed Google Flu Vaccine Finder.
 
@@ -109,7 +109,7 @@ Helping enterprise customers and external developers build successful products o
 
 ## Featured Work
 
-- **Whitepaper** — Modernizing your healthcare-data strategy. AWS Prescriptive Guidance, November 2023. Procedural, organizational, and technical guidance for healthcare executives advancing a data-driven mission, covering interoperability, security and compliance, research enablement, and cost sustainability, framed around the Quadruple Aim.
+- **Whitepaper** — Modernizing your healthcare-data strategy. AWS Prescriptive Guidance, November 2023. Procedural, organizational, and technical guidance for healthcare executives, covering interoperability, security and compliance, research enablement, and cost sustainability, framed around the Quadruple Aim.
 
 - **Blog Post** — [HMS People Heart Study streamlines digital research with AWS](https://aws.amazon.com/blogs/industries/hms-people-heart-study-streamlines-digital-research-with-aws/). AWS Industries Blog, June 2025. How Harvard Medical School's People Heart Study uses AWS HealthLake and connected services to ingest patients' provider records and deliver personalized cardiovascular-risk insights through an iPhone app.
 
@@ -127,7 +127,7 @@ Helping enterprise customers and external developers build successful products o
 
 - **Lecture** — [Research Foundations on Amazon Web Services](https://www.youtube.com/watch?v=fifoPAgDOYU). Stanford Deep Data Research Center, July 2022. Academic lecture introducing the foundations of running research workloads on AWS, oriented toward academic research teams and PIs new to cloud-based scientific computing.
 
-- **Conference Talk** — [Building Rich Media Experiences with Android](https://www.youtube.com/watch?v=e6GZveYJxzA). Google Developer Days India, December 2017. Co-presented with Dan Galpin on building outstanding media apps for Android, covering the Android Media Framework, picture-in-picture, MediaStyle notifications, the Channels and Programs API for Android TV, and high-performance audio for media creation apps.
+- **Conference Talk** — [Building Rich Media Experiences with Android](https://www.youtube.com/watch?v=e6GZveYJxzA). Google Developer Days India, December 2017. Co-presented with Dan Galpin on building media apps for Android, covering the Android Media Framework, picture-in-picture, MediaStyle notifications, the Channels and Programs API for Android TV, and high-performance audio for media creation apps.
 
 - **Webinar** — [UXD: What is User Context and Why Does it Matter?](https://www.youtube.com/watch?v=kckJl6MVot0). Android Developers, January 2014. Episode in the User Experience Design for Developers series, distilling user-research data on how people use their devices, the expectations they bring, and how those expectations shift with context.
 
