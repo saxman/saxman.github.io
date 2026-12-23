@@ -13,8 +13,8 @@ Leading AI and research engineering at the Gates Foundation's Institute for Dise
 [Hugging Face](https://huggingface.co/saxman) ·
 [Google Scholar](https://scholar.google.com/citations?user=1k_KVTUAAAAJ&hl=en) ·
 [LinkedIn](https://linkedin.com/in/saxman) ·
-[Resume (PDF)](resume.pdf) ·
-[CV (PDF)](cv.pdf)
+Resume ([HTML](resume.html) / [PDF](resume.pdf)) ·
+CV ([HTML](cv.html) / [PDF](cv.pdf))
 
 ---
 
@@ -50,17 +50,17 @@ Designing and delivering data-intensive, scientific, and clinical software syste
 - Led design and development of third-party data, AI, and ML services for Amazon Halo, Echo Buds, and Echo Loop (Amazon's first health and wellness consumer devices).
 - Architected interoperable, HIPAA-compliant clinical research platforms and cross-institute federated research systems at the University of Michigan.
 - Led architecture of Google's medical record interoperability services/APIs for Google Health, and developed full-stack, large-scale web applications, including Google's Flu Vaccine Finder.
-- Designed repeatable, complex technical solutions drawing on microservices, serverless, event-driven systems, full-stack web and mobile application architectures.
+- Designed technical solutions using microservices, serverless and event-driven systems, and full-stack web and mobile architectures.
 
 #### Solutions Architecture & Developer Relations
 
-Helping enterprise customers and external developers build successful products on cloud and platform technologies, with a focus on health, science, and geospatial.
+Helping enterprise customers and external developers build products on cloud and platform technologies, with a focus on health, science, and geospatial.
 
 - Principal Solutions Architect at AWS guiding academic medicine customers on cloud architectures for clinical decision support, high-throughput genomics, and precision medicine.
 - Managed AWS initiatives in generative AI, machine learning, advanced computing, and federated research for academic institutions worldwide.
 - Led academic research launch partnerships for [Service Workbench on AWS](https://aws.amazon.com/blogs/publicsector/announcing-service-workbench-solution-collaborative-research-environment) (2020), with Harvard Medical School's Department of Biomedical Informatics, the Stanford Deep Data Research Center (Department of Genetics), and other US R1 universities, and for its successor, [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023). Led the teams delivering these solutions to partners, and built the pipeline of partner requirements that drove both products' roadmaps.
-- Staff Developer Advocate for Google Maps, scaling developer messaging and supporting geospatial data visualizations and mobile mapping applications.
-- Lead Developer Advocate for Google Health, supporting the platform's pivot to integrated clinical and device/wearable data, and represented Google at HHS ONC on PHRs in meaningful use.
+- Staff Developer Advocate for Google Maps, reaching tens of thousands of developers through YouTube content on geospatial data visualization and mobile mapping.
+- Lead Developer Advocate for Google Health, supported the platform's pivot to integrated clinical and device/wearable data, and represented Google at HHS ONC on PHRs in meaningful use.
 - Managed launch-critical health & wellness developer partnerships for Android Wear, Google Glass, Maps, and Fit, and Amazon Halo launch partners (Cerner, John Hancock, Weight Watchers).
 
 #### Biomedical Research & Science
@@ -89,9 +89,9 @@ Helping enterprise customers and external developers build successful products o
 
 **Gates Foundation, Institute for Disease Modeling** — Leading AI and research engineering to advance global health, directing the delivery of infectious disease and health models, modeling frameworks, and AI systems that help researchers build the evidence behind the Gates Foundation's strategy and investment decisions for malaria, HIV, polio, maternal/infant health, and other priority programs. Guiding the team's development of modeling and AI techniques that make models easier for researchers and global health partners to access and use.
 
-**Amazon Web Services (AWS)** — Led global technical programs to accelerate adoption of cloud services by education and academic research institutions worldwide. Developed programs in generative AI, machine learning, advanced computing, and federated research for K–12, higher education, and academic research customers.
+**Amazon Web Services (AWS)** — Led global technical programs in generative AI, machine learning, advanced computing, and federated research for K–12, higher education, and academic research customers.
 
-**Amazon Web Services (AWS), Head of US Academic Medicine** — Led Academic Medicine Solutions Architecture for the US market. Team of subject matter experts in EHRs, medical imaging, healthcare data standards (HL7, FHIR, OMOP), bioinformatics, HPC, genomics, and AI/ML. Guided customers on optimal cloud architectures and complex healthcare and biomedical research problems including clinical decision support and precision medicine.
+**Amazon Web Services (AWS), Head of US Academic Medicine** — Led Academic Medicine Solutions Architecture for the US market. Team of subject matter experts in EHRs, medical imaging, healthcare data standards (HL7, FHIR, OMOP), bioinformatics, HPC, genomics, and AI/ML. Guided customers on cloud architectures for healthcare and biomedical research, including clinical decision support and precision medicine.
 
 **Amazon (Emerging Devices)** — Led design and development of third-party data, AI, and ML services for Amazon Halo, Echo Buds, and Echo Loop (Amazon's first health and wellness consumer devices). Managed technical partnerships with Cerner, John Hancock, and Weight Watchers.
 
@@ -103,7 +103,7 @@ Helping enterprise customers and external developers build successful products o
 
 **Google (Health)** — Led technical integrations as Google Health pivoted from a personal health record to a health & wellness platform. Represented Google at HHS ONC on PHRs in meaningful use. Led architecture of medical record interoperability APIs and developed Google Flu Vaccine Finder.
 
-**University of Michigan Health System** — Advanced clinical and translational sciences through the design and development of interoperable, HIPAA-compliant systems at the Michigan Institute for Clinical & Health Research (MICHR). Architected cross-institute federated research platforms and managed the engineering team delivering software systems for clinical and translational research.
+**University of Michigan Health System** — Designed and developed interoperable, HIPAA-compliant systems at the Michigan Institute for Clinical & Health Research (MICHR). Architected cross-institute federated research platforms and managed the engineering team delivering software systems for clinical and translational research.
 
 ---
 
@@ -133,11 +133,11 @@ Helping enterprise customers and external developers build successful products o
 
 - **Webinar** — [Google Maps API: Snazzy Maps](https://www.youtube.com/watch?v=iPq69CnYxMA). Google Developers, December 2013. Spotlight on Snazzy Maps, a community-driven gallery of styled-map presets for the Google Maps API.
 
-- **Conference Talk** — [Making Location Meaningful with the Google Maps APIs](https://www.youtube.com/watch?v=ggxGc_yT80s). Google I/O 2013. Co-presented with Kasia Derc-Fenske on going beyond raw position by using destinations, history, and behavior to deliver richer location-aware experiences with the Google Maps APIs.
+- **Conference Talk** — [Making Location Meaningful with the Google Maps APIs](https://www.youtube.com/watch?v=ggxGc_yT80s). Google I/O 2013. Co-presented with Kasia Derc-Fenske on using destinations, history, and behavior to build location-aware experiences with the Google Maps APIs.
 
 - **Conference Talk** — [Command and Control in the Living Room: Building Second Screen Apps for Google TV](https://www.youtube.com/watch?v=Nli4Vy2zGYA). Google I/O 2012. Co-presented with Dave Fisher on the second-screen pattern for Google TV: using smartphones, tablets, and PCs as companion controllers and content sources for the living-room device.
 
-- **Conference Talk** — [Google I/O 101: Introduction to Google TV](https://www.youtube.com/watch?v=CXFoxHeHF2A). Google I/O 2012. Introductory session walking developers through the basics of building for Google TV, the Android-powered device at the center of the living room.
+- **Conference Talk** — [Google I/O 101: Introduction to Google TV](https://www.youtube.com/watch?v=CXFoxHeHF2A). Google I/O 2012. Introductory session walking developers through the basics of building for Google TV, the Android-powered device for the living room.
 
 ---
 
@@ -199,7 +199,7 @@ Helping enterprise customers and external developers build successful products o
 [GitHub](https://github.com/saxman) ·
 [Google Scholar](https://scholar.google.com/citations?user=1k_KVTUAAAAJ&hl=en) ·
 [LinkedIn](https://linkedin.com/in/saxman) ·
-[Resume (PDF)](resume.pdf) ·
-[CV (PDF)](cv.pdf)
+Resume ([HTML](resume.html) / [PDF](resume.pdf)) ·
+CV ([HTML](cv.html) / [PDF](cv.pdf))
 
-© 2025 Paul Saxman
+© 2026 Paul Saxman
