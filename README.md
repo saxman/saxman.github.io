@@ -4,7 +4,7 @@
 
 Seattle, WA, USA
 
-Leading AI and research engineering at the Gates Foundation's Institute for Disease Modeling, equipping researchers to turn models and data into evidence for global health decisions. My 20+ years across Google, Amazon, AWS, and academic medicine follow a single arc: partnering closely with users to build solutions that scale access to science and amplify its impact on human health. M.Sc. Biomedical Informatics (UMich); 10+ years managing global cross-functional teams.
+Engineering and AI/ML Leader with 20+ years of experience scaling scientific computing, biomedical research, and consumer health technologies. Currently leading a research and AI engineering team at the Gates Foundation Institute for Disease Modeling, building tools and AI capabilities that accelerate epidemiological discovery and global health impact. Previously held technical and leadership roles across Google (Health, Maps, Android Wear, Glass), Amazon (Halo, Echo), AWS (Academic Medicine, Education & Research), and the University of Michigan Health System. 10+ years managing global, cross-functional teams that turn complex science into systems people use at scale. M.Sc. in Biomedical Informatics (University of Michigan). Active open-source builder of agentic AI systems for scientific research.
 
 > Open to advisory roles, speaking engagements, and collaborations in AI/ML, biomedical research, and global health.
 
