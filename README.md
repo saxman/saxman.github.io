@@ -24,7 +24,7 @@ Leading AI and research engineering at the Gates Foundation's Institute for Dise
 
 - **[kokua](https://github.com/saxman/kokua)** — A hackable personal AI assistant, built on aimu, that I'm developing so people can look inside an agentic system and see how it works. It runs as an always-on assistant: it chats in the terminal or the browser, writes and runs its own skills, connects to remote MCP services, delegates independent subtasks to isolated sub-agents, schedules its own proactive work, and remembers facts and documents across conversations. The turn loop is visible by default, streaming reasoning, tool calls, results, and sub-agent cards as they happen. Agents, their tools, and their delegation graph are declared in one config file, front ends and toolsets are added as plugins, and all state lives in plain files owned by the user.
 
-- **[genscai](https://github.com/saxman/genscai)** — Recipes and notebooks demonstrating how to apply generative AI to science and research workflows, with a focus on health and infectious disease modeling. Covers the full pipeline from automated literature retrieval (medRxiv, configurable APIs) through information extraction, document embedding and clustering with science-specific models (SPECTER, NV-Embed), document classification, knowledge graph construction, and intelligent agent development using agent frameworks and tools.
+- **[genscai](https://github.com/saxman/genscai)** — Recipes and notebooks demonstrating how to apply generative AI to science and research workflows, with a focus on health and infectious disease modeling. Covers the full pipeline from automated literature retrieval (medRxiv, configurable APIs) through information extraction, document embedding and clustering with science-specific models (SPECTER, NV-Embed), document classification, knowledge graph construction, and building research agents.
 
 ---
 
@@ -50,7 +50,7 @@ Designing and delivering data-intensive, scientific, and clinical software syste
 - Led design and development of novel third-party data, AI, and ML services for Amazon Halo, Echo Buds, and Echo Loop (Amazon's first health and wellness consumer devices).
 - Architected interoperable, HIPAA-compliant clinical research platforms and cross-institute federated research systems at the University of Michigan.
 - Led architecture of Google's medical record interoperability services/APIs for Google Health, and developed full-stack, large-scale web applications, including Google's Flu Vaccine Finder.
-- Designed repeatable, complex technical solutions leveraging a deep understanding of microservices, serverless, event-driven systems, full-stack web and mobile application architectures.
+- Designed repeatable, complex technical solutions drawing on microservices, serverless, event-driven systems, full-stack web and mobile application architectures.
 
 #### Solutions Architecture & Developer Relations
 

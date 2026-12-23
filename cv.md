@@ -10,7 +10,7 @@ Seattle, WA ·
 [huggingface.co/saxman](https://huggingface.co/saxman) ·
 [Google Scholar](https://scholar.google.com/citations?user=1k_KVTUAAAAJ&hl=en)
 
-Engineering and AI/ML Leader with 20+ years of experience scaling scientific computing, biomedical research, and consumer health technologies. Currently leading a research and AI engineering team at the Gates Foundation Institute for Disease Modeling, building tools and AI capabilities that accelerate epidemiological discovery and global health impact. Previously held technical and leadership roles across Google (Health, Maps, Android Wear, Glass), Amazon (Halo, Echo), AWS (Academic Medicine, Education & Research), and the University of Michigan Health System. Proven track record of 10+ years managing global cross-functional teams to translate complex science into user-centric, scalable systems. M.Sc. in Biomedical Informatics (University of Michigan). Active open-source builder of agentic AI systems for scientific research.
+Engineering and AI/ML Leader with 20+ years of experience scaling scientific computing, biomedical research, and consumer health technologies. Currently leading a research and AI engineering team at the Gates Foundation Institute for Disease Modeling, building tools and AI capabilities that accelerate epidemiological discovery and global health impact. Previously held technical and leadership roles across Google (Health, Maps, Android Wear, Glass), Amazon (Halo, Echo), AWS (Academic Medicine, Education & Research), and the University of Michigan Health System. 10+ years managing global, cross-functional teams that turn complex science into systems people use at scale. M.Sc. in Biomedical Informatics (University of Michigan). Active open-source builder of agentic AI systems for scientific research.
 
 ## Experience
 
@@ -27,7 +27,7 @@ Engineering and AI/ML Leader with 20+ years of experience scaling scientific com
 *Global Technical Lead, Education and Academic Research* · Oct 2022 – Oct 2024
 
 - Led global technical programs and strategic initiatives (generative AI, machine learning, advanced computing, federated research), accelerating cloud adoption across K–12, higher education, edtech, and academic research worldwide.
-- Co-authored multiple, high-impact guides with strategic AWS partners on ML and generative AI for higher education, including case studies with Harvard Medical School, Stanford, and IU (a top 100 university by enrollment).
+- Co-authored multiple, high-impact guides with strategic AWS partners on ML and generative AI for higher education, including case studies with Harvard Medical School, Stanford, and IU International University.
 - Continued driving AWS research product development through Service Workbench's successor, [Research and Engineering Studio on AWS](https://aws.amazon.com/blogs/hpc/new-research-and-engineering-studio-on-aws/) (2023), leading academic launch partnerships and the teams delivering the solution to partners, and carrying the partner requirements pipeline into the new product's roadmap.
 
 ### Amazon Web Services (AWS)
